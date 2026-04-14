@@ -1,0 +1,10 @@
+# Ignore system files (Windows and Mac keep these hidden)
+Thumbs.db
+.DS_Store
+
+# Ignore log files (files that record errors or events)
+*.log
+
+# Ignore temporary folders or backup files
+*.tmp
+*.bak
